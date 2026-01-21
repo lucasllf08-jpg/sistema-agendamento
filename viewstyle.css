@@ -1,0 +1,200 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+    background-color: #F7D8DC;
+    font-family: "Inter", sans-serif;
+    color: #4A2C38;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Container principal */
+main {
+    max-width: 480px;
+    margin: 0 auto;
+    background: #B75C6F;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 20px rgba(183, 92, 111, 0.4);
+}
+
+/* Título */
+h2 {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #F7D8DC;
+    text-align: center;
+}
+
+/* Tabela estilo cards */
+table {
+    width: 100%;
+    border: none;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+/* Remove header visual */
+thead {
+    display: none;
+}
+
+/* Card */
+tbody tr {
+    background: #EEAEB5;
+    border-radius: 0.6rem;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.12);
+    display: block;
+    padding: 1rem 1.5rem;
+}
+
+/* Células */
+tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.35rem 0;
+    font-weight: 500;
+    color: #4A2C38;
+    border: none; /* 👈 remove qualquer borda */
+}
+
+/* Nome em destaque */
+tbody td:first-child {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Labels mobile */
+tbody td::before {
+    content: attr(data-label);
+    font-weight: 700;
+    color: #814750;
+}
+
+/* Ações */
+td.actions-cell {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+/* Botões */
+.btn-action {
+    padding: 0.4rem 0.75rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background-color: #6A9FAD;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #D9534F;
+    color: #fff;
+}
+
+/* Botão voltar */
+button {
+    width: 100%;
+    margin-top: 2rem;
+    padding: 0.9rem;
+    border-radius: 0.75rem;
+    border: none;
+    background: linear-gradient(90deg, #D4847F 0%, #EEAEB5 100%);
+    font-weight: 700;
+    letter-spacing: 0.12px;
+    color: #4A2C38;
+    cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    tbody td {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+tbody tr {
+    margin-bottom: 1.25rem; /* antes: 12px */
+}
+.btn-action {
+    padding: 0.45rem 0.85rem;
+    border: none;
+    border-radius: 0.6rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+
+    transition: 
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.btn-action:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.btn-action:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+button {
+    transition: 
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 25px rgba(238, 174, 181, 0.9);
+}
+.btn-confirm {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+.btn-confirm:hover {
+    background-color: #43A047;
+}
+
+.btn-cancel {
+    background-color: #FF9800;
+    color: #fff;
+}
+
+.btn-cancel:hover {
+    background-color: #FB8C00;
+}
+.status-confirmado {
+    opacity: 1;
+}
+
+.status-cancelado {
+    opacity: 0.5;
+    text-decoration: line-through;
+}
+
+.status-pendente {
+    opacity: 1;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <img src="./assets/nail.png" alt="Logo">
+    </header>
+
+    <main>
+        <section>
+            <div>
+                <h2 class="title">Agendamento</h2>
+                <p>Dados do cliente</p>
+
+                <form id="form">
+                    <input id="nomeInput" type="text" placeholder="Nome do cliente:" required>
+                    <input id="cpfInput" placeholder="CPF:">
+                    <input id="telInput" type="text" placeholder="Telefone:">
+                    <input id="emailInput" type="email" placeholder="Email:">
+
+                    <p>Dados do Agendamento</p>
+                    <div class="row">
+                        <select id="servicoSelect" required>
+                            <option value="">Selecione o serviço</option>
+                            <option value="Manicure">Manicure</option>
+                            <option value="Pedicure">Pedicure</option>
+                            <option value="Esmaltação em gel">Esmaltação em gel</option>
+                            <option value="Nail art">Nail art</option>
+                        </select>
+                        <label for="data"></label>
+                        <input type="date" id="data" name="data" required>
+
+                        <select id="pagamentoSelect" required>
+                            <option value="">Forma de pagamento</option>
+                            <option value="Debito">Débito</option>
+                            <option value="Credito">Crédito</option>
+                            <option value="Dinheiro">Dinheiro</option>
+                            <option value="Pix">Pix</option>
+                        </select>
+                    </div>
+                    <input id="obsInput" type="text" placeholder="Observações:">
+
+
+                    <button>
+                        Agendar
+                    </button>
+                    <button onclick="window.location.href='view.html'">
+                        Agendamentos
+                    </button>
+                    
+                </form>
+                <script src="agenamento.js" defer></script>
+
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
